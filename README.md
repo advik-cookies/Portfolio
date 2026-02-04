@@ -8,5 +8,6 @@ It showcases my projects, skills, and resume.
 ## Features
 - About Me section
 - Projects with links to GitHub repos
+- Photographs
 - Downloadable Resume
 - Contact section
