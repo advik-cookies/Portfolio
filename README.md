@@ -3,10 +3,11 @@
 This is my personal portfolio website, built with HTML and CSS, and hosted using GitHub Pages.  
 It showcases my projects, skills, and resume.
 
-**Live site:** [https://cookies101-cookies.github.io/Portfolio/](https://cookies101-cookies.github.io/Portfolio/)
+**Live site:** [https://advik-cookies.github.io/Portfolio/](https://cookies101-cookies.github.io/Portfolio/)
 
 ## Features
 - About Me section
 - Projects with links to GitHub repos
+- Photographs
 - Downloadable Resume
 - Contact section
