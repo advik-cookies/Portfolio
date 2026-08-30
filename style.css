@@ -210,12 +210,33 @@ section {
   justify-items: center;
 }
 
-.music-grid .instagram-media {
-  margin: 0 !important;
-  width: 100% !important;
-  max-width: 360px !important;
-  border-radius: 12px !important;
-  border: 1px solid var(--glass) !important;
+.music-card {
+  text-decoration: none;
+  color: inherit;
+  gap: 4px;
+  width: 100%;
+  min-height: 140px;
+  box-sizing:border-box;
+  justify-content: center;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.music-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.music-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--accent), #7c5cff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  color: #021018;
+  margin-bottom: 8px;
 }
 
 /* ---------- Photography Grid ---------- */
